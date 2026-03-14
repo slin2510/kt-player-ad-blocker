@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "KT-Player Preroll Ad Blocker",
+  "version": "1.0.2",
+  "description": "Removes ad prerolls from kt-player.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ktplayer-preroll-adblock@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["webRequest", "webRequestBlocking", "<all_urls>"],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  }
+}

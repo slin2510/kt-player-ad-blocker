@@ -1,0 +1,5 @@
+.directory
+build/
+node_modules/
+*.sublime-workspace
+/nbproject/private/s
